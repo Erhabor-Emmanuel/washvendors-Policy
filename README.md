@@ -64,6 +64,6 @@ If you have any questions or suggestions about our Privacy Policy, do not hesita
 
 Developer: Washermann
 
-📧 \washvendors@gmail.com
+📧 \washermann@gmail.com
 
 ---
