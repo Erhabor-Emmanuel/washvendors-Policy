@@ -23,7 +23,7 @@ To provide you with access to our app services and secure your account, we colle
 
 ---
 
-### 2. Third-Party Services (Google AdMob)
+### 2. Third-Party Services
 
 We use the collected information strictly to:
 
